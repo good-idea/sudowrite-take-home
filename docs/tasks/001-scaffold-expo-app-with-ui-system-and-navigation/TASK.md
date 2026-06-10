@@ -1,12 +1,12 @@
 ---
-id: "001"
-title: "Scaffold Expo app with UI system and navigation"
-slug: "scaffold-expo-app-with-ui-system-and-navigation"
-type: "feature"
-status: "open"
+id: '001'
+title: 'Scaffold Expo app with UI system and navigation'
+slug: 'scaffold-expo-app-with-ui-system-and-navigation'
+type: 'feature'
+status: 'in-progress'
 milestone: null
-created: "2026-06-10"
-updated: "2026-06-10"
+created: '2026-06-10'
+updated: '2026-06-10'
 ---
 
 # Scaffold Expo app with UI system and navigation
