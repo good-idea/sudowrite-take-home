@@ -10,11 +10,39 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.sudowrite.takehome.speechedit"
+      "bundleIdentifier": "com.sudowrite.takehome.speechedit",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow Speech to Edit to transcribe spoken edit instructions.",
+        "NSMicrophoneUsageDescription": "Allow Speech to Edit to listen to spoken edit instructions."
+      }
     },
-    "plugins": ["expo-router"],
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.4"
+          }
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Speech to Edit to listen to spoken edit instructions.",
+          "speechRecognitionPermission": "Allow Speech to Edit to transcribe spoken edit instructions.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ]
+    ],
     "experiments": {
       "typedRoutes": true
+    },
+    "android": {
+      "permissions": ["android.permission.RECORD_AUDIO"],
+      "package": "com.sudowrite.takehome.speechedit"
     }
   }
 }
