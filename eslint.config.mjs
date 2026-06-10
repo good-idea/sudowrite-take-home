@@ -9,6 +9,8 @@ export default [
       'build',
       'coverage',
       'worktrees',
+      '.expo',
+      '**/.expo',
       '.astro',
     ],
   },

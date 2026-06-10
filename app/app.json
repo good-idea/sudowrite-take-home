@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Speech to Edit",
+    "slug": "speech-to-edit",
+    "scheme": "speechedit",
+    "version": "0.0.1",
+    "icon": "./assets/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sudowrite.takehome.speechedit"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

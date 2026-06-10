@@ -3,6 +3,8 @@ dist/
 build/
 .turbo/
 *.log
+.expo/
+app/.expo/
 tsconfig.tsbuildinfo
 .DS_Store
 

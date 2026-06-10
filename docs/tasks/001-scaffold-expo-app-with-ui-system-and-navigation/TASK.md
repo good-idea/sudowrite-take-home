@@ -3,7 +3,7 @@ id: '001'
 title: 'Scaffold Expo app with UI system and navigation'
 slug: 'scaffold-expo-app-with-ui-system-and-navigation'
 type: 'feature'
-status: 'in-progress'
+status: 'completed'
 milestone: null
 created: '2026-06-10'
 updated: '2026-06-10'
@@ -21,12 +21,12 @@ First milestone of the speech-to-edit take-home (see `docs/BRIEF.md`). Establish
 
 ## Requirements
 
-- [ ] Expo app in `app/` workspace, TypeScript, runs on an iPhone via `npx expo run:ios`
-- [ ] `expo-router` with two routes: `index` (Home) and `doc/[id]` (Editor)
-- [ ] UI primitives in `app/src/ui/`: `theme.ts` tokens (colors, spacing, type scale, radii) plus `Text`, `Button`, `Card`, `Screen`
-- [ ] Home: list of document cards (title + 2-line truncated snippet); tapping navigates to the editor
-- [ ] Editor: editable multiline `TextInput` seeded with the brief's sample text (local state for now; hardcoded docs are fine)
-- [ ] `pnpm run lint` and `pnpm run type-check` pass
+- [x] Expo app in `app/` workspace, TypeScript, runs on an iPhone via `npx expo run:ios`
+- [x] `expo-router` with two routes: `index` (Home) and `doc/[id]` (Editor)
+- [x] UI primitives in `app/src/ui/`: `theme.ts` tokens (colors, spacing, type scale, radii) plus `Text`, `Button`, `Card`, `Screen`
+- [x] Home: list of document cards (title + 2-line truncated snippet); tapping navigates to the editor
+- [x] Editor: editable multiline `TextInput` seeded with the brief's sample text (local state for now; hardcoded docs are fine)
+- [x] `pnpm run lint` and `pnpm run type-check` pass
 
 ## Approach
 
@@ -43,5 +43,5 @@ App launches on a phone, Home shows cards, tapping opens an editable editor with
 
 ## Postmortem
 
-**Models:** <!-- the models used in this session. Agents: use the /session-info command to get this. -->
-**Notes:** <!-- What went well, what was tricky, approximations made, anything to improve next time -->
+**Models:** openai-codex/gpt-5.5 — 75 turns, 3,742,466 tokens, $3.314480
+**Notes:** Scaffolded the Expo app with Tamagui, expo-router, feature folders, reusable UI primitives, and seeded editor content. The app was verified on Joseph’s iPhone. Expo SDK 56 initially hit a Swift 6.2 toolchain requirement on the installed Xcode 16.4 / Swift 6.1 setup, so the app was aligned to Expo SDK 54 to keep physical-device delivery working locally.
