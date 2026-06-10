@@ -10,7 +10,12 @@ They were too full of her son.
 
 For a year, the forest stood silent and empty. Then one spring morning, Susan heard the familiar patter of small feet running down the trailhead. She looked out the kitchen window and saw Thomas-no, she still couldn't bring herself to call him that-dashing into the woods with a net and a mason jar.`
 
-export const documents: Document[] = [
+/**
+ * Seed content written to the server the first time the index is empty.
+ * After that, documents live in Yjs (see `app/src/sync/`); this data is no
+ * longer the source of truth.
+ */
+export const seedDocuments: Document[] = [
   {
     id: 'forest-kingdom',
     title: "Thomas's Kingdom",
@@ -22,7 +27,3 @@ export const documents: Document[] = [
     body: 'Try a spoken instruction like “Replace Susan with Janet.” Later tasks will turn this placeholder into live speech capture, synced persistence, and trusted AI edits.',
   },
 ]
-
-export function getDocument(id: string): Document | undefined {
-  return documents.find((document) => document.id === id)
-}
