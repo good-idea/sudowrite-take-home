@@ -47,4 +47,12 @@ export default [
       'no-console': 'off',
     },
   },
+  {
+    // CommonJS config files (e.g. metro.config.js, babel.config.js) legitimately
+    // use require()/module.exports.
+    files: ['**/*.config.js', '**/metro.config.js', '**/babel.config.js'],
+    rules: {
+      '@typescript-eslint/no-require-imports': 'off',
+    },
+  },
 ]

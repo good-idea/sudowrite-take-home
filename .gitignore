@@ -1,6 +1,10 @@
 node_modules/
 dist/
 build/
+
+# y-websocket LevelDB persistence
+api/.ydata/
+*.ydata/
 .turbo/
 *.log
 .expo/

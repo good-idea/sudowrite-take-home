@@ -1,36 +1,37 @@
 import { Stack, useLocalSearchParams } from 'expo-router'
-import { useMemo, useState } from 'react'
 import { ScrollView, TextInput } from 'react-native'
 import { YStack } from 'tamagui'
 
+import { useDocument } from '../../sync/useDocument'
 import { Button } from '../../ui/Button'
 import { Screen } from '../../ui/Screen'
 import { Text } from '../../ui/Text'
 import { theme } from '../../ui/theme'
-import { getDocument } from '../documents/documents'
 
 export function EditorScreen() {
   const { id } = useLocalSearchParams<{ id: string }>()
-  const document = useMemo(() => getDocument(id), [id])
-  const [draft, setDraft] = useState(document?.body ?? '')
-
-  if (!document) {
-    return (
-      <Screen justifyContent="center">
-        <Stack.Screen options={{ title: 'Missing draft' }} />
-        <Text variant="title">Draft not found</Text>
-        <Text muted>Go back and choose another document.</Text>
-      </Screen>
-    )
-  }
+  const { title, body, synced, setTitle, setBody } = useDocument(id)
 
   return (
     <Screen paddingBottom={0}>
-      <Stack.Screen options={{ title: document.title }} />
+      <Stack.Screen options={{ title: title || 'Untitled' }} />
+
       <YStack gap="$2">
-        <Text variant="title">{document.title}</Text>
-        <Text muted>
-          Plain text for now. Your edits are local until sync lands next.
+        <TextInput
+          onChangeText={setTitle}
+          placeholder="Untitled"
+          placeholderTextColor={theme.color.textMuted}
+          style={{
+            color: theme.color.text,
+            fontSize: theme.type.title,
+            fontWeight: '700',
+          }}
+          value={title}
+        />
+        <Text muted variant="caption">
+          {synced
+            ? 'Synced. Edits save automatically and merge across devices.'
+            : 'Connecting to sync server…'}
         </Text>
       </YStack>
 
@@ -40,7 +41,9 @@ export function EditorScreen() {
       >
         <TextInput
           multiline
-          onChangeText={setDraft}
+          onChangeText={setBody}
+          placeholder="Start writing…"
+          placeholderTextColor={theme.color.textMuted}
           scrollEnabled={false}
           style={{
             backgroundColor: theme.color.surface,
@@ -54,7 +57,7 @@ export function EditorScreen() {
             padding: theme.space[4],
             textAlignVertical: 'top',
           }}
-          value={draft}
+          value={body}
         />
       </ScrollView>
 

@@ -1,3 +1,6 @@
+// Install TextEncoder/TextDecoder before any Yjs code runs.
+import '../src/sync/polyfills'
+
 import { Stack } from 'expo-router'
 import { StatusBar } from 'expo-status-bar'
 import { TamaguiProvider } from 'tamagui'
