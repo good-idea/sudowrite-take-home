@@ -1,0 +1,18 @@
+node_modules/
+dist/
+build/
+.turbo/
+*.log
+tsconfig.tsbuildinfo
+.DS_Store
+
+# Environment files (exclude all .env files except .env.example)
+.env
+.env.*
+!.env.example
+
+worktrees/*
+!worktrees/.gitignore
+
+# Per-worktree metadata (written by wt:create)
+.worktree-info

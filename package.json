@@ -1,0 +1,45 @@
+{
+  "name": "sudowrite-take-home",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "task:create": "tsx ./scripts/tasks/create-task.ts",
+    "task:update": "tsx ./scripts/tasks/update-task.ts",
+    "task:validate": "tsx ./scripts/tasks/validate-task.ts",
+    "task:validate-all": "tsx ./scripts/tasks/validate-all.ts",
+    "task:list": "tsx ./scripts/tasks/list-tasks.ts",
+    "wt:init": "bash ./scripts/worktree/wt-init.sh",
+    "wt:create": "bash ./scripts/worktree/wt-create.sh",
+    "wt:start": "bash ./scripts/worktree/wt-start.sh",
+    "wt:wrap": "bash ./scripts/worktree/wt-wrap.sh",
+    "wt:help": "bash ./scripts/worktree/wt-help.sh",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "type-check": "pnpm -r --if-present type-check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "tsx": "^4.22.3",
+    "typescript": "^5.0.0",
+    "vitest": "^4.1.5",
+    "zod": "^4.3.6",
+    "@typescript-eslint/eslint-plugin": "^8.20.0",
+    "@typescript-eslint/parser": "^8.20.0",
+    "eslint": "^9.18.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.6"
+  },
+  "lint-staged": {
+    "*.{js,mjs,cjs,ts,tsx,astro}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml}": [
+      "prettier --write"
+    ]
+  }
+}
