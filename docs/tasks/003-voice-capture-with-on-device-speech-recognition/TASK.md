@@ -21,11 +21,11 @@ The brief requires a button that starts audio recording for voice edit instructi
 
 ## Requirements
 
-- [ ] `expo-speech-recognition` installed with mic + speech-recognition permission strings in app config; prebuild succeeds
-- [ ] Record button in the editor: tap to start, tap to stop (or auto-stop on end of speech)
-- [ ] Live partial transcript displayed while speaking; final transcript surfaced to the editor screen
-- [ ] Clear states: idle / listening / error (permission denied, recognizer unavailable)
-- [ ] Hook-based API (`useSpeechInstruction()` in `app/src/ai/` or similar) returning status + transcript, so task 004 consumes a string and nothing else
+- [x] `expo-speech-recognition` installed with mic + speech-recognition permission strings in app config; prebuild succeeds
+- [x] Record button in the editor: tap to start, tap to stop (or auto-stop on end of speech)
+- [x] Live partial transcript displayed while speaking; final transcript surfaced to the editor screen
+- [x] Clear states: idle / listening / error (permission denied, recognizer unavailable)
+- [x] Hook-based API (`useSpeechInstruction()` in `app/src/ai/` or similar) returning status + transcript, so task 004 consumes a string and nothing else
 
 ## Approach
 
@@ -36,6 +36,10 @@ The brief requires a button that starts audio recording for voice edit instructi
 ## Working state at completion
 
 Speak into the phone, see your words appear; instruction string available in state.
+
+## Known issues
+
+- After rebasing on task 002 sync work, the editor can clear out document contents. Task 003 remains `in-progress` until this is investigated and fixed.
 
 ---
 

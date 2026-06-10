@@ -7,6 +7,7 @@ export const theme = {
     textMuted: '#7A6757',
     primary: '#8B4D2E',
     primaryPressed: '#6F3B22',
+    danger: '#B3261E',
     border: '#E5D5C3',
   },
   space: {
