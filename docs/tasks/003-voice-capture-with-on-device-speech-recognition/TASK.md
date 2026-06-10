@@ -1,12 +1,12 @@
 ---
-id: "003"
-title: "Voice capture with on-device speech recognition"
-slug: "voice-capture-with-on-device-speech-recognition"
-type: "feature"
-status: "open"
+id: '003'
+title: 'Voice capture with on-device speech recognition'
+slug: 'voice-capture-with-on-device-speech-recognition'
+type: 'feature'
+status: 'in-progress'
 milestone: null
-created: "2026-06-10"
-updated: "2026-06-10"
+created: '2026-06-10'
+updated: '2026-06-10'
 ---
 
 # Voice capture with on-device speech recognition
