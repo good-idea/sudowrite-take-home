@@ -1,12 +1,12 @@
 ---
-id: "002"
-title: "Yjs multi-document sync with y-websocket server"
-slug: "yjs-multi-document-sync-with-y-websocket-server"
-type: "feature"
-status: "open"
+id: '002'
+title: 'Yjs multi-document sync with y-websocket server'
+slug: 'yjs-multi-document-sync-with-y-websocket-server'
+type: 'feature'
+status: 'in-progress'
 milestone: null
-created: "2026-06-10"
-updated: "2026-06-10"
+created: '2026-06-10'
+updated: '2026-06-10'
 ---
 
 # Yjs multi-document sync with y-websocket server
